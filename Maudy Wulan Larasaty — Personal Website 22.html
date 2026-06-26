@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)file:///C:/Users/maudywulan%20larasaty/Desktop/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maudy Wulan Larasaty — Personal Website</title>
+  <link href="./Maudy Wulan Larasaty — Personal Website 22_files/css2" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0f0f23;
+      color: #e0e0e0;
+      line-height: 1.8;
+    }
+
+    /* ===== NAVBAR ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 15, 35, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 22px;
+      background: linear-gradient(135deg, #f093fb, #f5576c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: #aaa;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f5576c;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: radial-gradient(ellipse at 50% 0%, #1a1a4e 0%, #0f0f23 70%);
+    }
+
+    .hero-content h1 {
+      font-size: 48px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #f093fb, #f5576c, #f6d365);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .hero-content .subtitle {
+      font-size: 20px;
+      color: #f5576c;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: #999;
+      font-size: 16px;
+    }
+
+    .btn-scroll {
+      display: inline-block;
+      padding: 12px 32px;
+      background: linear-gradient(135deg, #f093fb, #f5576c);
+      color: #fff;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn-scroll:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(245, 87, 108, 0.4);
+    }
+
+    /* ===== SECTION ===== */
+    section {
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: center;
+      background: linear-gradient(135deg, #f6d365, #f5576c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* ===== ABOUT ===== */
+    .about {
+      background: #13133a;
+    }
+
+    .about-text p {
+      margin-bottom: 18px;
+      font-size: 15px;
+      color: #ccc;
+      text-align: justify;
+    }
+
+    .about-text p:first-child {
+      font-size: 18px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .highlight {
+      color: #f5576c;
+      font-weight: 600;
+    }
+
+    /* ===== EDUCATION ===== */
+    .education {
+      background: #0f0f23;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 15px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: linear-gradient(180deg, #f093fb, #f5576c);
+      border-radius: 10px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 40px;
+    }
+
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -33px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      background: #f5576c;
+      border-radius: 50%;
+      border: 3px solid #0f0f23;
+      box-shadow: 0 0 0 3px #f5576c;
+    }
+
+    .timeline-item .year {
+      font-weight: 700;
+      color: #f6d365;
+      font-size: 14px;
+    }
+
+    .timeline-item h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin: 5px 0 8px;
+    }
+
+    .timeline-item .desc {
+      font-size: 14px;
+      color: #999;
+    }
+
+    /* ===== SKILLS & HOBBIES ===== */
+    .skills-hobbies {
+      background: #13133a;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .card-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 16px;
+      padding: 30px;
+    }
+
+    .card-box h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .card-box p {
+      font-size: 14px;
+      color: #bbb;
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .skill-bars {
+      margin-top: 15px;
+    }
+
+    .skill-bar-item {
+      margin-bottom: 18px;
+    }
+
+    .skill-bar-item .skill-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 500;
+      color: #ddd;
+      margin-bottom: 5px;
+    }
+
+    .skill-bar-item .bar {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .skill-bar-item .bar .fill {
+      height: 100%;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #f093fb, #f5576c);
+      width: 0%;
+    }
+
+    .hobby-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .hobby-tag {
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(245, 87, 108, 0.15);
+      color: #f5576c;
+      border: 1px solid rgba(245, 87, 108, 0.2);
+    }
+
+    /* ===== QUOTE ===== */
+    .quote-section {
+      background: radial-gradient(ellipse at 50% 50%, #1a1a4e, #0f0f23);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .quote-section blockquote {
+      font-size: 24px;
+      font-style: italic;
+      color: #fff;
+      max-width: 700px;
+      margin: 0 auto 10px;
+      font-weight: 300;
+    }
+
+    .quote-section .author {
+      color: #f6d365;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #0a0a1a;
+      color: #666;
+      font-size: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 700px) {
+      nav ul {
+        display: none;
+      }
+
+      .hero-content h1 {
+        font-size: 32px;
+      }
+
+      .hero-content .subtitle {
+        font-size: 16px;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .section-title {
+        font-size: 26px;
+      }
+
+      .timeline {
+        padding-left: 30px;
+      }
+
+      .timeline-item::before {
+        left: -25px;
+        width: 12px;
+        height: 12px;
+      }
+
+      .quote-section blockquote {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <div class="logo">Maudy.</div>
+    <ul>
+      <li><a href="file:///C:/Users/maudywulan%20larasaty/Desktop/index.html#tentang">Tentang</a></li>
+      <li><a href="file:///C:/Users/maudywulan%20larasaty/Desktop/index.html#pendidikan">Pendidikan</a></li>
+      <li><a href="file:///C:/Users/maudywulan%20larasaty/Desktop/index.html#keahlian">Keahlian</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Maudy Wulan Larasaty</h1>
+      <div class="subtitle">✨ Mahasiswi Sistem Komputer</div>
+      <p>
+        Seorang perempuan kelahiran Kalianda, 10 April 2006, yang memiliki semangat besar untuk belajar dan berkembang. 
+        Dari Lampung Selatan menuju Universitas Pamulang — ini adalah cerita perjalanan saya.
+      </p>
+      <a href="file:///C:/Users/maudywulan%20larasaty/Desktop/index.html#tentang" class="btn-scroll">Kenali Aku Lebih Dekat ↓</a>
+    </div>
+  </section>
+
+  <!-- ===== TENTANG SAYA ===== -->
+  <section class="about" id="tentang">
+    <div class="container">
+      <h2 class="section-title">✨ Tentang Saya</h2>
+      <div class="about-text">
+
+        <p>
+          Halo! Nama saya <span class="highlight">Maudy Wulan Larasaty</span>. Saya lahir di 
+          <span class="highlight">Kalianda, Lampung Selatan</span> pada tanggal <span class="highlight">10 April 2006</span>. 
+          Sejak kecil saya tumbuh di lingkungan yang penuh dengan kasih sayang keluarga, dan itu yang membuat saya 
+          menjadi pribadi yang percaya diri, pekerja keras, dan selalu ingin belajar hal-hal baru. Saat ini saya 
+          berstatus sebagai mahasiswi aktif di <span class="highlight">Universitas Pamulang</span> yang berlokasi 
+          di Kota Serang, Banten, mengambil program studi <span class="highlight">S1 Sistem Komputer</span>.
+        </p>
+
+        <p>
+          Perjalanan hidup saya tidak selalu mulus, tapi justru dari situlah saya belajar untuk terus melangkah maju. 
+          Saya percaya bahwa setiap orang punya potensi luar biasa di dalam dirinya, dan pendidikan adalah kunci 
+          untuk membuka pintu-pintu kesempatan itu. Saya sangat bersyukur bisa berkuliah di Universitas Pamulang, 
+          sebuah kampus yang memberikan saya wawasan luas, teman-teman baru dari berbagai daerah, dan pengalaman 
+          berharga yang tidak akan saya lupakan seumur hidup.
+        </p>
+
+        <p>
+          Sebagai anak rantau yang merantau dari Lampung ke Banten, saya belajar banyak hal: bagaimana mengatur 
+          waktu antara kuliah dan kehidupan pribadi, bagaimana bertahan di tengah kesibukan perkuliahan, serta 
+          bagaimana tetap bersemangat meskipun jauh dari orang tua. Semua pengalaman ini membentuk saya menjadi 
+          pribadi yang lebih dewasa, mandiri, dan bertanggung jawab.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PENDIDIKAN ===== -->
+  <section class="education" id="pendidikan">
+    <div class="container">
+      <h2 class="section-title">🎓 Perjalanan Pendidikan</h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <span class="year">SD — 2012 - 2018</span>
+          <h3>SDN 1 Bangunan</h3>
+          <div class="desc">
+            Saya memulai pendidikan dasar saya di SDN 1 Bangunan. Di sinilah saya pertama kali belajar membaca, 
+            menulis, dan berhitung. Masa-masa SD adalah masa yang paling menyenangkan karena saya bisa bermain 
+            sambil belajar bersama teman-teman. Guru-guru saya di SD sangat sabar dan penuh perhatian, mereka 
+            yang menjadi alasan saya menyukai dunia pendidikan sejak kecil.
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">SMP — 2018 - 2021</span>
+          <h3>SMP PGRI 1 Palas</h3>
+          <div class="desc">
+            Lanjut ke bangku SMP, saya bersekolah di SMP PGRI 1 Palas. Masa SMP adalah masa transisi yang 
+            cukup menantang, tapi saya sangat menikmatinya. Saya mulai mengenal mata pelajaran yang lebih 
+            kompleks dan mulai menemukan minat saya terhadap teknologi dan komputer. Di sinilah saya mulai 
+            belajar Microsoft Word dan Excel, yang kemudian menjadi keahlian andalan saya hingga sekarang.
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">SMA — 2021 - 2024</span>
+          <h3>SMA Babul Hikmah Kalianda</h3>
+          <div class="desc">
+            SMA Babul Hikmah Kalianda menjadi tempat saya menempuh pendidikan menengah atas. Sekolah yang 
+            berbasis Islam ini tidak hanya mengajarkan ilmu akademik, tetapi juga nilai-nilai agama dan 
+            akhlak yang sangat berharga. Saya banyak mendapatkan pengalaman berharga di sini, mulai dari 
+            organisasi, kegiatan ekstrakurikuler, hingga persahabatan yang masih terjalin sampai sekarang. 
+            Lulus dari SMA adalah salah satu pencapaian yang membuat saya dan keluarga bangga.
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <span class="year">S1 — 2024 - Sekarang</span>
+          <h3>Universitas Pamulang — Sistem Komputer</h3>
+          <div class="desc">
+            Saat ini saya sedang menempuh pendidikan S1 di <strong>Universitas Pamulang</strong>, Kota Serang, Banten, 
+            dengan jurusan <strong>Sistem Komputer</strong>. Dunia perkuliahan benar-benar membuka mata saya akan 
+            luasnya ilmu pengetahuan, khususnya di bidang teknologi. Saya belajar tentang hardware, software, 
+            jaringan komputer, pemrograman, dan masih banyak lagi. Saya sangat bersemangat untuk terus belajar 
+            dan mengembangkan diri di bidang ini, karena saya percaya teknologi adalah masa depan.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOBI & KEAHLIAN ===== -->
+  <section class="skills-hobbies" id="keahlian">
+    <div class="container">
+      <h2 class="section-title">💡 Hobi &amp; Keahlian</h2>
+
+      <div class="grid-2">
+        <!-- HOBI -->
+        <div class="card-box">
+          <h3>🍳 Hobi Saya</h3>
+          <p>
+            Salah satu hobi terbesar saya adalah <strong>memasak</strong>. Bagi saya, memasak bukan sekadar 
+            kegiatan sehari-hari, tapi juga bentuk seni dan ekspresi diri. Saya senang bereksperimen dengan 
+            berbagai resep, mencoba masakan tradisional Indonesia hingga makanan modern. Memasak juga menjadi 
+            pelarian yang menyenangkan di sela-sela kesibukan kuliah. Ada kepuasan tersendiri ketika melihat 
+            orang-orang menikmati masakan yang saya buat. Selain itu, melalui memasak saya belajar tentang 
+            kesabaran, ketelitian, dan kreativitas — nilai-nilai yang juga berguna di dunia perkuliahan.
+          </p>
+          <div class="hobby-tags">
+            <span class="hobby-tag">🍳 Memasak</span>
+            <span class="hobby-tag">👩‍🍳 Masak Tradisional</span>
+            <span class="hobby-tag">🧁 Baking</span>
+          </div>
+        </div>
+
+        <!-- KEAHLIAN -->
+        <div class="card-box">
+          <h3>📊 Keahlian Saya</h3>
+          <p>
+            Di era digital seperti sekarang, saya sangat memahami pentingnya kemampuan mengoperasikan 
+            perangkat lunak perkantoran. Keahlian utama saya adalah menggunakan <strong>Microsoft Word</strong> 
+            dan <strong>Microsoft Excel</strong>. Saya sudah terbiasa membuat dokumen, laporan, surat menyurat, 
+            hingga proposal menggunakan Word. Sementara di Excel, saya mampu mengolah data, membuat tabel, 
+            grafik, dan menggunakan rumus-rumus dasar hingga menengah. Saya terus mengasah kemampuan ini 
+            karena saya yakin keterampilan administrasi dan pengolahan data sangat dibutuhkan di dunia kerja 
+            nantinya, terutama di bidang sistem komputer yang saya tekuni.
+          </p>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-label">
+                <span>Microsoft Word</span>
+                <span>85%</span>
+              </div>
+              <div class="bar">
+                <div class="fill" style="width: 85%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label">
+                <span>Microsoft Excel</span>
+                <span>75%</span>
+              </div>
+              <div class="bar">
+                <div class="fill" style="width: 75%;"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label">
+                <span>Memasak</span>
+                <span>80%</span>
+              </div>
+              <div class="bar">
+                <div class="fill" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section class="contact" id="kontak">
+    <div class="container">
+      <h2 class="section-title">📞 Hubungi Saya</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <a href="mailto:maudywulanlarasaty@gmail.com">maudywulanlarasaty@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📱</div>
+          <h3>Nomor Telepon</h3>
+          <a href="tel:083130804591">0831-3080-4591</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <h3>Alamat</h3>
+          <p>Walantaka, Serang, Banten</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE ===== -->
+  <section class="quote-section">
+    <blockquote>
+      "Pendidikan adalah senjata paling ampuh yang bisa kamu gunakan untuk mengubah dunia."
+    </blockquote>
+    <div class="author">— Nelson Mandela</div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    © 2026 — Maudy Wulan Larasaty. Dibuat dengan ❤️ dari Serang, Banten.
+  </footer>
+
+
+</body></html>
